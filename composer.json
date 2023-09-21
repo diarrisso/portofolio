@@ -1,0 +1,15 @@
+{
+    "name": "mamadidiarrisso/html",
+    "autoload": {
+        "psr-4": {
+            "Mamadidiarrisso\\Html\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "DDEV User",
+            "email": "nobody@example.com"
+        }
+    ],
+    "require": {}
+}
